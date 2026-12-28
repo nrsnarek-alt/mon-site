@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+table {
+    border-collapse: collapse;
+    margin: auto;
+    width: 90%;
+    max-width: 800px;
+    table-layout: fixed;
+    background-color: #f4faff;
+}
+
+td, th {
+    border: 1px solid black;
+    padding: 15px;
+    text-align: center;
+}
+
+th {
+    font-size: 20px;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+img:hover {
+    box-shadow: 6px 6px 10px gray;
+}
+
+.photo {
+    width: 200px;
+}
+
+.logo {
+    width: 300px;
+}
+
+.formation {
+    width: 300px;
+}
